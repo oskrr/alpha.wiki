@@ -1,0 +1,1 @@
+the main framework to manage and push scripts, applications and preferences to macOS clients in the field is called JAMF. there are also other alternatives such as munki and Intune, however none of these come close to the ease of use and community based approach of JAMF. here I will detail some of my scripts, findings and some interesting projects going on with my implementation.
