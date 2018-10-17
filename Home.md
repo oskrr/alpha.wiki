@@ -1,0 +1,1 @@
+wiki for macOS and Windows sysadmins using bash and PowerShell to administer computers.
